@@ -27,7 +27,3 @@ Como posibles resultados se espera obtener un prototipo funcional en laboratorio
 
 # Poster
 <img width="469" height="674" alt="image" src="https://github.com/user-attachments/assets/f3b9d106-b6de-4e74-83ae-048588d59b34" />
-
-# Imagen - banner de la implementación del proyecto
-
-# Vídeo del proyecto
