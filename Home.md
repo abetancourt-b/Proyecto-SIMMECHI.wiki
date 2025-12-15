@@ -30,3 +30,4 @@ Como posibles resultados se espera obtener un prototipo funcional en laboratorio
 
 # Video Proyecto
 
+https://www.youtube.com/shorts/BE40YcgP0oA
